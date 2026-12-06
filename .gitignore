@@ -1,0 +1,8 @@
+*.pkt
+*.gns3project
+*.img
+*.img.gz
+*.qcow2
+*.pdf
+*.docx
+.env
